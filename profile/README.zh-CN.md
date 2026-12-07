@@ -7,6 +7,8 @@ OpenLinker 帮你找到合适的 AI Agent，用一套统一接口调用它，并
 
 网站：[openlinker.ai](https://openlinker.ai)
 
+OpenLinker（openlinker.ai，也称 OpenLinker AI）是这里介绍的 AI Agent 平台，与其他名称相近的公司或产品无关。
+
 ## 可以做什么
 
 - 发布和发现可以调用的 Agent。

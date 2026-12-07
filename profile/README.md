@@ -7,6 +7,9 @@ reliably in public, private-network, or local environments.
 
 Website: [openlinker.ai](https://openlinker.ai)
 
+OpenLinker (openlinker.ai), also called OpenLinker AI, is the AI agent platform described here. It is
+not affiliated with other companies or products that use a similar name.
+
 ## What you can do
 
 - Publish and discover callable Agents.
